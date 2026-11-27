@@ -1,10 +1,10 @@
 :root {
-    --cor-primaria: #2563eb;
-    --cor-fundo: #0f172a;
-    --cor-card: #1e293b;
-    --cor-texto: #f8fafc;
-    --cor-muted: #94a3b8;
-    --borda: rgba(148, 163, 184, 0.2);
+    --cor-primaria: #eb2525;
+    --cor-fundo: #2a0f0f;
+    --cor-card: #3b1e1e;
+    --cor-texto: #000000;
+    --cor-muted: #fdfdfd;
+    --borda: rgba(184, 148, 148, 0.2);
 }
 
 * {

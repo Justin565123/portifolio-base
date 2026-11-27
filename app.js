@@ -1,15 +1,15 @@
 const portfolio = {
     "tema": {
-        "corPrimaria": "#2563eb",
-        "corFundo": "#0f172a",
-        "corCard": "#1e293b",
+        "corPrimaria": "#25aceb",
+        "corFundo": "#0f202a",
+        "corCard": "#1e2e3b",
         "corTexto": "#f8fafc"
     },
     "perfil": {
         "nome": "Pablo Justin",
         "cargo": "Estudante de Tecnologia | Desenvolvedor(a)",
         "resumo": "Apaixonado por resolver problemas com código, aprender novas tecnologias e construir projetos práticos.",
-        "foto": "./assets/avatar-placeholder.png",
+        "foto": "./avatar-placeholder.png",
         "links": [
             {
                 "rotulo": "GitHub",
